@@ -1,0 +1,52 @@
+/* Жалпы беттин стили */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f8ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    max-width: 500px;
+}
+
+/* Сүрөттүн стили */
+.image-container img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* Кнопкалардын тобу */
+.button-group {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Кнопкалардын өзүнүн стили */
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2e8b57; /* Жашыл түс */
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Чычканды үстүнө алып барганда өзгөрүүсү */
+.btn:hover {
+    background-color: #1e5d3a;
+    transform: scale(1.05);
+}
